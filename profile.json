@@ -1,0 +1,48 @@
+{
+  "username": "25sahilvarshney",
+  "name": "Sahil Varshney",
+  "accent": "#d7ff3c",
+  "roles": ["B.Tech CSE @ GLA University", "Full-Stack Developer", "Java & JS"],
+  "chips": ["@25sahilvarshney", "Agra, India"],
+  "headlines": [
+    "Building full-stack web apps with React & Node.js.",
+    "B.Tech CSE student at GLA University, Agra.",
+    "Exploring React hooks, APIs, and Java OOP."
+  ],
+  "about": "B.Tech Computer Science (CSE) student at GLA University from Agra. Building full-stack JavaScript, React, Node.js, Java, and Python projects across frontend and backend repositories.",
+  "now": "working on full-stack web apps & sharpening React + Node.js skills.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sahil-varshney", "url": "https://linkedin.com/in/sahil-varshney"},
+    {"kind": "instagram", "label": "Instagram", "handle": "@sahilvtp25", "url": "https://instagram.com/sahilvtp25"},
+    {"kind": "youtube", "label": "YouTube", "handle": "@sahilvarshney3495", "url": "https://youtube.com/@sahilvarshney3495"},
+    {"kind": "github", "label": "GitHub", "handle": "@25sahilvarshney", "url": "https://github.com/25sahilvarshney"}
+  ],
+  "work_subtitle": "projects & labs",
+  "projects": [
+    {
+      "repo": "TravoGenie",
+      "description": "Travel booking platform with React frontend and Node.js + Express backend.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "fullStack_practical",
+      "description": "Full-stack Node.js & Express backend with routes, models, and auth middleware.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "REACTLABHOOKS",
+      "description": "Interactive React 19 & Vite playground exploring hooks and demo labs.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "theorycodes",
+      "description": "Java OOP implementations, theory questions, and Python gaming scripts.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": ["c", "java", "js", "py", "react", "nextjs", "nodejs", "express", "tailwind", "vite", "docker", "git"]
+}
