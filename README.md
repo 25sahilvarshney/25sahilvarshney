@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sahil-varshney"><img src="assets/link-1.svg" width="24%" alt="LinkedIn in/sahil-varshney"></a>
+  <a href="https://www.linkedin.com/in/sahil-varshney-1aa6b5301/"><img src="assets/link-1.svg" width="24%" alt="LinkedIn in/sahil-varshney-1aa6b5301"></a>
   <a href="https://instagram.com/sahilvtp25"><img src="assets/link-2.svg" width="24%" alt="Instagram @sahilvtp25"></a>
   <a href="https://youtube.com/@sahilvarshney3495"><img src="assets/link-3.svg" width="24%" alt="YouTube @sahilvarshney3495"></a>
   <a href="https://github.com/25sahilvarshney"><img src="assets/link-4.svg" width="24%" alt="GitHub @25sahilvarshney"></a>
